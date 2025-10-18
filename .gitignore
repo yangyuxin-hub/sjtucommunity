@@ -1,0 +1,51 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# 构建产物
+dist/
+build/
+unpackage/
+.temp/
+.rn_temp/
+
+# 编辑器
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# 日志
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 微信开发者工具
+project.config.json
+project.private.config.json
+
+# HBuilderX
+.hbuilderx/
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
